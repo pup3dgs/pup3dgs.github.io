@@ -345,6 +345,13 @@ body {
   aspect-ratio: 16 / 9;
 }
 
+/* video_comparison.js caps the teaser at 80% of the window height and then narrows the
+   container to the canvas. Applying the same cap here reserves that final width before the
+   clip loads, so the teaser does not shrink sideways (a layout shift) when the script runs. */
+.hero-teaser .video-compare-container {
+  max-width: min(100%, calc(80vh * 16 / 9));
+}
+
 /* ---- Related work ----
    Was an <ol> whose items ran title, "(CVPR 2025)", "[BibTeX]" and the description
    together as one inline paragraph. The numbering implied a ranking that isn't
