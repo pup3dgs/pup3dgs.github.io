@@ -193,6 +193,8 @@
     <!-- Fonts. Noto Sans is self-hosted (see tools/build-webfonts.sh); Google
          Sans is proprietary, so it stays on Google's CDN but loads without
          blocking first paint, falling back to Noto Sans until it arrives. -->
+    <!-- The hero comparison's poster is the first thing painted, so it is fetched early. -->
+    <link rel="preload" href="./static/images/playroom_poster.jpg?v=2026.12.05.1" as="image" fetchpriority="high">
     <link rel="preload" href="./static/webfonts/noto-sans-latin.woff2?v=2026.12.05.1" as="font"
         type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./static/css/noto-sans.css?v=2026.12.05.1">
@@ -364,7 +366,7 @@
                         <video class="video" id="v2" loop playsinline autoplay muted
                             poster="static/images/playroom_poster.jpg?v=2026.12.05.1" onplay="resizeAndPlay(this)"
                             aria-label="Source video for the Playroom comparison slider: PUP 3D-GS and LightGaussian renders side by side">
-                            <source src="static/videos/playroom_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01"'>
+                            <source src="static/videos/playroom_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01.0.08M.08"'>
                             <source src="static/videos/playroom_compressed.mp4?v=2026.12.05.1" type="video/mp4">
                         </video>
                         <canvas class="videoMerge" id="v2Merge" role="img"
@@ -483,35 +485,35 @@
                                 <div class="slideshow-slide">
                                     <video data-poster="static/images/bonsai_poster.jpg?v=2026.12.05.1" muted loop playsinline preload="none"
                                         aria-label="Bonsai scene" onclick="this.paused ? this.play() : this.pause()">
-                                        <source data-src="static/videos/bonsai_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01"'>
+                                        <source data-src="static/videos/bonsai_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01.0.08M.08"'>
                                         <source data-src="static/videos/bonsai_compressed.mp4?v=2026.12.05.1" type="video/mp4">
                                     </video>
                                 </div>
                                 <div class="slideshow-slide">
                                     <video data-poster="static/images/counter_poster.jpg?v=2026.12.05.1" muted loop playsinline preload="none"
                                         aria-label="Counter scene" onclick="this.paused ? this.play() : this.pause()">
-                                        <source data-src="static/videos/counter_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01"'>
+                                        <source data-src="static/videos/counter_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01.0.08M.08"'>
                                         <source data-src="static/videos/counter_compressed.mp4?v=2026.12.05.1" type="video/mp4">
                                     </video>
                                 </div>
                                 <div class="slideshow-slide">
                                     <video data-poster="static/images/garden_poster.jpg?v=2026.12.05.1" muted loop playsinline preload="none"
                                         aria-label="Garden scene" onclick="this.paused ? this.play() : this.pause()">
-                                        <source data-src="static/videos/garden_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01"'>
+                                        <source data-src="static/videos/garden_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01.0.08M.08"'>
                                         <source data-src="static/videos/garden_compressed.mp4?v=2026.12.05.1" type="video/mp4">
                                     </video>
                                 </div>
                                 <div class="slideshow-slide">
                                     <video data-poster="static/images/kitchen_poster.jpg?v=2026.12.05.1" muted loop playsinline preload="none"
                                         aria-label="Kitchen scene" onclick="this.paused ? this.play() : this.pause()">
-                                        <source data-src="static/videos/kitchen_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01"'>
+                                        <source data-src="static/videos/kitchen_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01.0.08M.08"'>
                                         <source data-src="static/videos/kitchen_compressed.mp4?v=2026.12.05.1" type="video/mp4">
                                     </video>
                                 </div>
                                 <div class="slideshow-slide">
                                     <video data-poster="static/images/room_poster.jpg?v=2026.12.05.1" muted loop playsinline preload="none"
                                         aria-label="Room scene" onclick="this.paused ? this.play() : this.pause()">
-                                        <source data-src="static/videos/room_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01"'>
+                                        <source data-src="static/videos/room_compressed.av1.mp4?v=2026.12.05.1" type='video/mp4; codecs="av01.0.08M.08"'>
                                         <source data-src="static/videos/room_compressed.mp4?v=2026.12.05.1" type="video/mp4">
                                     </video>
                                 </div>
